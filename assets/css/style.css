@@ -75,12 +75,11 @@ footer {
 }
 
 .profile-image img {
-  width: 250px;
+  width: 100%;
+  max-width: 250px;
   height: 300px;
-  border-radius: 0%;
+  clip-path: ellipse(50% 50% at 50% 50%); /* horizontal radius, vertical radius, center position */
   object-fit: cover;
-  object-position: top;
-  box-shadow: 0 4px 8px rgba(0,0,0,0.3);
 }
 
 .profile-text {

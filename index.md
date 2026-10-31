@@ -9,14 +9,26 @@ title: Home
   </div>
   <div class="profile-text">
     <p>
-    I am an undergraduate at Cornell interested in computer architecture and operating systems,
-    and am currently doing research in distributed systems.
+      I am a first-year CS PhD student at 
+      <a href="https://eecs.berkeley.edu/">UC Berkeley</a>
+      advised by 
+      <a href="https://people.eecs.berkeley.edu/~prabal/">Prabal Dutta</a>.
+      My interests lie broadly in the area of systems, ranging from resource-constrained
+      embedded systems to fault tolerant distributed protocols. I am currently
+      particularly interested in how these systems interact with the physical world.
     </p>
-    <p>This site contains my research artifacts. <!-- and occasional blog posts. --></p>
-    
-    <ul>
-      <li><strong>Research Projects:</strong> See <a href="/research/">Research</a></li>
-      <!-- <li><strong>Recent Blog:</strong> See <a href="/blog/">Blog</a></li> -->
-    </ul>
+    <p>
+      Prior to UC Berkeley, I was an undergraduate at
+      <a href="https://www.cs.cornell.edu/">Cornell University</a>,
+      where I was fortunate to be advised by
+      <a href="https://www.cs.cornell.edu/home/rvr/">Robbert van Renesse</a> and
+      <a href="https://www.cs.cornell.edu/fbs/">Fred Schneider</a>.
+    </p>
+    <p style="word-spacing: 2px;">
+      <strong>Contact:</strong> 
+      <a href="mailto:yacqub@berkeley.edu">Email</a>
+      <a href="https://www.linkedin.com/in/yacqub-mohamed-b4652b258/">LinkedIn</a>
+      <a href="https://github.com/yacyam/">GitHub</a>
+    </p>    
   </div>
 </div>
